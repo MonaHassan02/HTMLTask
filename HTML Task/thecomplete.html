@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Form</title>
+</head>
+<body>
+    <h2 style="text-align: center;">The Complete Form</h2>
+    <div style="border: 1px solid #dbd0d0; width: 400px; padding: 20px; margin: auto; font-family: sans-serif; background-color: rgb(228, 227, 227);">
+        
+        <h3>Your basic info</h3>
+        <form>
+            <label for="name" style="font-weight: bold; ">Name</label><br>
+            <input type="text" id="name" style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 20px; margin-top: 12px;"><br>
+            <label for="email" style="font-weight: bold;">Email</label><br>
+            <input type="email" id="email" style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 20px; margin-top: 12px;"><br>
+            <label for="password" style="font-weight: bold;">Password</label><br>
+            <input type="password" id="password" style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 20px; margin-top: 12px;"><br>
+            <label style="font-weight: bold; ;">Age:</label><br>
+            <input type="radio" id="under16" name="age" value="under16" style="margin-bottom: 12px; margin-top: 15px;"><label for="under16">Under 16</label><br>
+            <input type="radio" id="over16" name="age" value="over16"><label for="over16">16 or Older</label><br>
+    
+            <h3 style="margin-top: 20px;">Your profile</h3>
+            <label for="biography" style="font-weight: bold;">Biography</label><br>
+            <textarea id="biography" rows="4" style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 10px; margin-top: 12px;"></textarea><br>
+            <label for="courses" style="font-weight: bold;">Select Courses</label><br>
+            <select id="courses" style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 15px; margin-top: 12px;">
+                <option>Computer Science Engineering</option>
+            </select><br>
+            <label style="font-weight: bold;">Interests:</label><br>
+            <input type="checkbox" id="engineering" style="margin-top: 12px;"><label for="engineering">Engineering</label><br>
+            <input type="checkbox" id="business"><label for="business">Business</label><br>
+            <input type="checkbox" id="law"><label for="law">Law</label><br>
+            <button type="submit" style="background-color: #008080; color: white; padding: 10px 20px; border: none; width: 100%; font-size: 16px; margin-top: 20px; cursor: pointer;">SUBMIT</button>
+        </form>
+    </div>
+</body>
+</html>
